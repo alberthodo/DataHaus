@@ -1,0 +1,277 @@
+Good — this stack is actually **clean, realistic, and MVP-strong**.
+
+Let’s rewrite everything properly in **Scrum + your exact stack: Supabase + Next.js (Vercel) + Reddit API + Gemini**.
+
+---
+
+# 🧩 MVP — Product Intelligence (Scrum Definition)
+
+## 🎯 Epic
+
+**As a founder, I want to see real customer problems and buying signals from Reddit so I can understand what to build and who to target.**
+
+---
+
+# 📦 Product Backlog (MVP)
+
+## 1. User Input (Story)
+
+**As a user, I want to describe my product and target audience so the system can find relevant Reddit conversations.**
+
+### Acceptance Criteria:
+
+* Input 1: “What are you building?”
+* Input 2: “Who is it for?”
+* Button: “Generate insights”
+* Stores query in Supabase
+
+---
+
+## 2. Reddit Data Collection (Story)
+
+**As the system, I want to fetch relevant Reddit posts so I can analyze real conversations.**
+
+### Acceptance Criteria:
+
+* Pull posts from Reddit API
+* Target relevant subreddits (based on keyword matching or preset list)
+* Return:
+
+  * post title
+  * post content
+  * top comments
+  * link to thread
+
+---
+
+## 3. AI Analysis (Gemini) (Story)
+
+**As a user, I want the system to extract meaning from conversations so I don’t have to read everything manually.**
+
+### Acceptance Criteria:
+
+Using Gemini:
+
+* Cluster posts into pain points
+* Extract buying signals (intent to buy tools)
+* Detect recurring themes
+* Generate short insight summary
+
+Output structured JSON:
+
+* Pain points
+* Buying signals
+* Opportunities
+* Key quotes
+
+---
+
+## 4. Insight Dashboard (Story)
+
+**As a user, I want a simple page showing insights so I can quickly understand my market.**
+
+### Acceptance Criteria:
+
+Single page shows:
+
+* 🔥 Top Pain Points (grouped)
+* 💰 Buying Signals (intent posts)
+* 💬 Real Quotes from Reddit
+* 🧠 Opportunity Summary (Gemini output)
+* 🔗 Conversations to Join
+
+---
+
+## 5. Data Storage (Supabase) (Story)
+
+**As a system, I want to store user queries and results so users can revisit insights.**
+
+### Acceptance Criteria:
+
+* Store:
+
+  * user input
+  * generated insights
+  * timestamp
+* Allow retrieval of past reports
+
+---
+
+## 6. Conversation Ranking (Story)
+
+**As a user, I want the most relevant discussions surfaced so I can focus on high-value conversations.**
+
+### Acceptance Criteria:
+
+* Rank posts by:
+
+  * relevance to query
+  * engagement (comments/upvotes if available)
+  * intent signals
+* Return top 5–10 threads
+
+---
+
+# 🖥️ MVP UI (Next.js Web Page)
+
+## Single Page Layout
+
+### 1. Input Section
+
+* Product description field
+* Target audience field
+* Generate button
+
+---
+
+### 2. Results Section
+
+#### 🔥 Pain Points
+
+Grouped customer frustrations
+
+#### 💰 Buying Signals
+
+People actively looking for solutions
+
+#### 💬 Real Conversations
+
+* Reddit post title
+* excerpt
+* link
+
+#### 🧠 AI Summary (Gemini)
+
+Short explanation of market insight
+
+#### 🔗 Join These Conversations
+
+Top 3–5 threads to engage with
+
+---
+
+# 🧱 Tech Stack (MVP — Your Final Choice)
+
+## 🖥️ Frontend + Backend
+
+* **Next.js (Vercel)**
+
+  * UI + API routes in same app
+
+---
+
+## 🗄️ Database
+
+* **Supabase**
+
+  * store user queries
+  * store generated insights
+  * optional caching layer
+
+---
+
+## 📡 Data Source
+
+* **Reddit API**
+
+  * fetch posts
+  * fetch comments
+  * subreddit-based discovery
+
+---
+
+## 🧠 AI Layer
+
+* **Google Gemini API**
+
+  * cluster conversations
+  * extract insights
+  * generate summaries
+  * detect buying intent
+
+---
+
+## 🚀 Hosting
+
+* **Vercel**
+
+  * free tier deployment
+  * instant CI/CD from GitHub
+
+---
+
+# 🧠 System Architecture (MVP Flow)
+
+```id="gcbh7a"
+User Input (Next.js UI)
+        ↓
+Next.js API Route
+        ↓
+Reddit API Fetch
+        ↓
+Raw posts + comments
+        ↓
+Gemini AI processing
+        ↓
+Structured insights JSON
+        ↓
+Supabase (store result)
+        ↓
+Frontend renders dashboard
+```
+
+---
+
+# 💸 Cost Profile (MVP)
+
+| Component  | Cost                 |
+| ---------- | -------------------- |
+| Vercel     | $0                   |
+| Supabase   | $0                   |
+| Reddit API | $0                   |
+| Gemini API | very low / free tier |
+| Total      | near $0              |
+
+---
+
+# 🚫 Explicit MVP Constraints
+
+Do NOT build:
+
+* multi-platform scraping (X, Discord, Slack)
+* user authentication system (optional later)
+* automation / posting features
+* dashboards with charts
+* CRM or lead tracking systems
+* complex permissions or teams
+
+---
+
+# ⚡ Definition of Done
+
+MVP is successful when:
+
+* User enters product idea
+* System pulls real Reddit discussions
+* Gemini extracts:
+
+  * pain points
+  * intent signals
+  * opportunities
+* User can clearly answer:
+
+  > “What are my customers struggling with and where are they talking about it?”
+
+---
+
+# 🧠 Core Product Idea (tight version)
+
+> A Reddit-powered AI analyst that tells founders what their customers are complaining about, what they want, and where to find them.
+
+---
+
+If you want next step, I can help you design:
+
+* your Supabase schema (tables + fields)
+* or the Gemini prompt (this is *critical for quality*)
+* or the exact Next.js folder structure so you can start building immediately
